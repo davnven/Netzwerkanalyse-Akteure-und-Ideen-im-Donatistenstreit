@@ -1,0 +1,177 @@
+Id,Label,Type
+
+A1, Augustine, actor
+A2, Donatists, actor
+A3, Catholic Church, actor
+A4, Apostates, actor
+A5, Schismatics, actor
+A6, Circumcellions, actor
+A7, Donatists under Primianus, actor
+A8, Rogatists, actor
+A9, Minor Donatist factions, actor
+A10, Possidius of Calama, actor
+A11, Crispinus, actor
+A12, Rogatus, actor
+A13, Roman Emperors (Christian), actor
+A14, Roman Emperors (Pagan), actor
+A15, Proconsul of Africa, actor
+A16, Maximinus, actor
+A17, Constantine I, actor
+A18, Melchiades of Rome, actor
+A19, Donatus, actor
+A20, Felix of Aptungi, actor
+A21, Aelianus, actor
+A22, Sons of Constantine, actor
+A23, Julian, actor
+A24, Rogatian, actor
+A25, Pontius, actor
+A26, Jovian, actor
+A27, Gratian, actor
+A28, Theodosius I, actor
+A29, Sons of Theodosius, actor
+A30, Petilian of Cirta, actor
+A32, Fortunatus of Constantina, actor
+A33, Maximianus, actor
+A34, Felicianus of Musti, actor
+A35, Praetextatus of Assura, actor
+A36, Primianus, actor
+A37, Optatus Gildonianus, actor
+
+
+
+
+I1, Baptism can be validly conferred outside Catholic unity, idea
+I2, Baptismal grace is retained despite schism or apostasy, idea
+I3, Baptism must not be repeated, idea
+I4, Ordination remains valid despite schism, idea
+I5, Sacramental validity is independent of the ministers separation from the Church, idea
+I6, Ecclesial communion is determined by agreement of will and practice, idea
+I7, Baptism received in schism can be valid but is only spiritually beneficial within Catholic unity, idea
+I8, Intent to preserve Catholic unity determines ecclesial belonging in exceptional cases, idea
+I9, Baptism is rightly received only within the Catholic Church,idea
+I10, Choosing uncertain sacramental validity over certain validity is sinful,idea
+I11, Knowingly receiving baptism in schism constitutes sin,idea
+I12, Culpability for schismatic baptism depends on knowledge and intention,idea
+I13, Ignorance mitigates guilt for receiving baptism in schism,idea
+I14, Baptism received in schism becomes efficacious only through reconciliation with the Catholic Church,idea
+I15, Claim that true baptism exists exclusively within ones own sect,idea
+I16, Fragmentation of the Church indicates departure from true ecclesial unity,idea
+I17, Salvation is not determined by numerical smallness or sectarian purity,idea
+I18, Elements of truth present in schism should be preserved while errors are corrected,idea
+I19, Separation from the Church constitutes a wound requiring healing rather than annihilation,idea
+I20, Good works and faith benefit salvation only when joined to ecclesial communion and charity,idea
+I21, Schism damages charity and thereby endangers all otherwise sound elements,idea
+I22, Persons in schism can be partially united to the Church through shared practices or sacraments,idea
+I23, The Church alone has the power to generate sons through baptism,idea
+I24, Schismatic communities generate baptismal offspring only by retaining elements of the Church,idea
+I25, Being baptized does not guarantee salvific belonging to the Church,idea
+I26, Remission of sins can occur sacramentally even where charity is lacking,idea
+I27, Lack of charity does not nullify baptism but prevents salvific participation,idea
+I28, Remission of sins at baptism can be impeded or reversed by deceit or lack of charity,idea
+I29, Reconciliation to Church unity activates the salvific efficacy of a validly received baptism,idea
+I30, Baptism belongs to God and the Church rather than to any schismatic group,idea
+I31, Lack of charity alone suffices to exclude from full ecclesial communion and salvation,idea
+I32, Birth through baptism originates from the Church even outside her visible boundaries,idea
+I33, Perseverance in discord (not mode of birth) causes exclusion from salvific communion,idea
+I34, Carnal disposition generates schism and prevents reception of spiritual realities,idea
+I35, Participation in sacraments does not eliminate the need for spiritual transformation,idea
+I36, The Church as mother generates both faithful and unfaithful members across history,idea
+I37, The spiritual quality of ministers does not determine the validity of sacraments they administer,idea
+I38, The spiritual or carnal outcome of baptism depends on the recipients disposition rather than the ministers state,idea
+I39, Carnal obstinacy separates from the Church even when outward membership remains,idea
+I40, Spiritual unity with the Church can persist despite outward separation,idea
+I41, No person should be despaired of whether inside or outside the Church,idea
+I42, Doctrinal disagreement is tolerable within the Church if charity and peace are preserved,idea
+I43, Universal conciliar authority determines binding doctrine in disputed matters,idea
+I44, Charity can compensate for doctrinal error without schism,idea
+I45, Erroneous belief about rebaptism is tolerable within Church unity but culpable in schism,idea
+I46, Baptism remains holy and valid even among heretics and schismatics but does not belong to them,idea
+
+I47, Legitimate coercion by secular authority can serve correction and salvation, idea
+I48, Fear combined with instruction is an effective means to lead to truth, idea
+I49, Civil power is ordained by God for the correction of religious error, idea
+I50, Loving correction may legitimately involve severity rather than indulgence, idea
+I51, Moral evaluation of coercion depends on intention rather than external action, idea
+I52, Persecution can be just or unjust depending on whether it serves truth and correction, idea
+I53, Christian rulers may legitimately punish the wicked for the sake of the Church, idea
+I54, Temporal coercion of heretics should be moderate and corrective rather than punitive, idea
+I55, Heretics may retain Christian sacraments yet err by establishing their own righteousness, idea
+I56, Appeal to secular rulers in church disputes is legitimate when aimed at correction and unity, idea
+I57, Separation from the Church over unproven or unknown guilt is unjustified and sinful, idea
+I58, The innocence of the universal Church is not nullified by alleged local crimes, idea
+I59, The moral value of coercion depends on the goodness of the end toward which it compels, idea
+I60, Coercion can remove ignorance prejudice and habitual inertia that block access to truth, idea
+I61, Imperial laws have demonstrably produced genuine conversions and ecclesial unity, idea
+I62, Coercion may initiate conversion but does not negate the necessity of free assent, idea
+I63, Secular authority is morally neutral and judged by whether it serves truth or persecutes it, idea
+I64, Resistance to legitimate authority aligned with truth constitutes resistance to God, idea
+I65, The universality of the Church across all nations is divinely revealed and non-negotiable, idea
+I66, Denial of the Churchs catholicity obstructs salvation by restricting access to remission of sins, idea
+I67, The worldwide spread of the Gospel is empirically evident and fulfills Christs prophecy, idea
+I82, Non-Christian emperors persecute Christians/the Church, idea
+
+I68, The Church seeks peace and unity as obedience to Christ even when met with hostility, idea
+I69, Separating baptized Christians from the Catholic Church constitutes theft against Christ, idea
+I70, The accusation of traditio against the Catholic Church is unproven and illegitimate, idea
+I71, Claiming exclusive catholicity for a local sect contradicts Scripture and Christs mandate, idea
+I72, Separation from the worldwide Church leads both oneself and others toward perdition, idea
+I73, Donatist violence is the causal reason for imperial coercion toward unity, idea
+I74, Voluntary conversions to Catholic unity were met with systematic Donatist persecution, idea
+I75, Imperial intervention functions as a response to injustice rather than its cause, idea
+I76, Donatist threats and arson were used to block Catholic preaching, idea
+I77, Catholic missionary activity was peaceful and defensive in intent, idea
+I78, Donatist violence escalated into attempted murder and arson, idea
+I79, Catholic clemency mitigated legal punishment of Donatist perpetrators, idea
+I80, Donatist appeals to imperial authority contradict their anti-coercion claims, idea
+I81, Donatist actions themselves provoked harsher imperial measures, idea
+I83, Donatists do not suffer as martyrs but are punished for wickedness and violence, idea
+I84, Authorities established by God should be used to resist Donatist violence and protect Christ’s peace, idea
+I85, Some people desire coercion as protection from Donatist oppression and as a path to truth, idea
+I86, Donatists rely on lies and false concessions rather than truth, idea
+I87, Trust should not be placed in human authority but in Christ and God’s promise to the Church, idea
+I88, Imperial authority and laws are preferable to violent factions but remain subordinate to divine authority, idea
+I89, The authority of the Church is divinely promised and granted not merely human, idea
+I90, Legitimate imperial laws depend on whether emperors serve truth or error, idea
+I91, Obedience to rulers is conditional upon obedience to God and truth, idea
+I92, When rulers serve truth resistance to their laws is resistance to divine truth, idea
+I93, Rebaptism constitutes an insult against Christ, idea
+I94, Legitimate ecclesiastical disputes may be judged by bishops delegated by emperors, idea
+I95, Caecilian was repeatedly judged innocent by legitimate authorities, idea
+I96, Donatist accusations of traditio were judicially disproven, idea
+I97, Persistence in schism after adverse judgments constitutes culpable obstinacy, idea
+I98, Christian emperors rightly legislate against schism in continuity with Constantine, idea
+I99, Pagan tolerance of schism serves hostility toward Christian unity, idea
+I100, Donatist appeals to pagan emperors undermine their claim to justice, idea
+I101, Legal severity against Donatists has consistent imperial precedent, idea
+I102, The judgment of Constantine remains valid and binding after his death, idea
+I103, Freedom to persist in error is worse for the soul than coercive correction, idea
+I104, Peace and unity must be preferred to discord above all arguments, idea
+I105, When emperors command what is good Christ commands through them, idea
+I106, The Church must not be divided by party allegiances but belong wholly to Christ, idea
+I107, Punishment for heretical error differs essentially from martyrdom for Catholic truth, idea
+I108, Royal law affirms that baptism does not depend on the moral quality of the minister, idea
+I109, If baptism depended on the minister faith would rest on human merit not divine grace, idea
+I110, Sacramental grace is always God's while administration belongs to humans, idea
+I111, God gives invisible grace even through unworthy ministers, idea
+I112, Unity requires common acceptance of the divine nature of sacramental grace, idea
+I113, Coercion and correction are instruments of divine pastoral care, idea
+I114, God acts through secular laws and penalties to recall those who stray, idea
+I115, Separation from the Catholic Church endangers salvation, idea
+I116, Refusal to engage in peaceful conference indicates lack of confidence in one's position, idea
+I117, Dialogue with sinners is legitimate and exemplified by Christ and the apostles, idea
+I118, Scripture reveals Christ and the Church inseparably, idea
+I119, The Church is universally spread among all nations, idea
+I120, Christological prophecies imply ecclesiological fulfillment, idea
+I121, Denial of the universal Church contradicts shared Scripture, idea
+I122, Christ overthrows idolatrous kingdoms and establishes the Church, idea
+I123, The Church fills the whole earth as fulfillment of prophecy, idea
+I124, From Jerusalem the Church spreads to all nations, idea
+I125, The suffering Christ gives birth to the fruitful universal Church, idea
+I126, Toleration of sinners within the Church without sharing their guilt, idea
+I127, The Church as mixed body until the final judgment, idea
+I128, Schism as greater evil than coexistence with sinners, idea
+I129, Authority of doctrine remains valid despite sinful ministers, idea
+I130, Schism leads to self-destruction rather than purification, idea
+I131, Visible Church must be accepted alongside invisible Christ, idea
+I132, Coercion toward unity as act of love, idea
+I133, Killing error to save the person, idea
